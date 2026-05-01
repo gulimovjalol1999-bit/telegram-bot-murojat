@@ -32,6 +32,7 @@ export class BotService {
   constructor(@InjectModel(Bot.name) private botModel: Model<BotDocument>) {
     this.bot = new TelegramBot(process.env.BOT_TOKEN as string, {
       polling: true,
+      // webHook: true
     });
 
     this.bot.setMyCommands([
