@@ -7,7 +7,7 @@ import { ConfigModule } from '@nestjs/config';
   imports: [
     ConfigModule.forRoot({envFilePath: ".env", isGlobal: true}),
     MongooseModule.forRoot(process.env.MONGO_DB as string),
-    BotModule
+    BotModule,
   ],
   controllers: [],
   providers: [],
